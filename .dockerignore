@@ -1,0 +1,8 @@
+.venv/
+.idea/
+__pycache__/
+catalog/static/
+client_requests.py
+db_schema.jpg
+.git
+.gitignore
